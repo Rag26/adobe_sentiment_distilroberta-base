@@ -6,9 +6,9 @@ from sklearn.model_selection import train_test_split
 # as some use the uncased csv file and others use the cased one
 
 # ======== EDIT HERE ========
-CSV_PATH = "data/name_of_ur_file.csv"  # Path to your CSV file
+CSV_PATH = "data/Updated Comments Cleaned Full.csv"  # Path to your CSV file
 TEXT_COL = "cleaned_comment_for_sentiment"      # Column containing the text
-LABEL_COL = "sentiment_label"                   # Change to "engagement_label" if needed
+LABEL_COL = "engagement_label"                   # Change to "engagement_label" if needed
 # ===========================
 
 # Load CSV
